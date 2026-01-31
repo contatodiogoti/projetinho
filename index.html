@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetinho</title>
+    <meta name="description" content="Projetinho Em Processo">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz Interativo Para Programadores</h1>
+        <p>Teste seu conhecimento e se desafie!</p>
+    </header>
+    <main>
+        <section> <!--Introdução -->
+            <h2>Sobre esse Quiz</h2>
+            <p>Criando esse <strong>quiz</strong> para desenvolver minhas <em>habilidades</em> em Html.</p>
+            <p>Venha se desafiar.</p>
+            <p>Estamos usando como linguagens de programação inicial do <abbr title="HyperText Markup Language">Html</abbr> e o <abbr title="Cascading Style Sheets">Css</abbr>.
+        </section>
+        <section> <!--Pergunta 1, Múltipla Escolha-->
+            <h2>Pergunta 1: Qual linguagem de programação é usada para personalizaro a aparência do site ?</h2>
+            <form>
+                <input type="radio" value="Html" id="p1a" name="Pergunta1">
+                <label for="p1a">Html</label>
+                <input type="radio" value="Html" id="p1b" name="Pergunta1">
+                <label for="p1b">Java</label>
+                <input type="radio" value="Html" id="p1c" name="Pergunta1">
+                <label for="p1c">Msql</label>
+                <input type="radio" value="Html" id="p1d" name="Pergunta1">
+                <label for="p1d">Css</label>
+            </form>
+        </section>
+        <section> <!--Pergunta 2, Texto-->
+            <h2>Pergunta 2: Cite um nome de uma linguagem de programação:</h2>
+            <input type="text" id="p2" name="Pergunta2"
+            placeholder="Digite sua resposta aqui:">
+        </section>
+        <section> <!--Pergunta 3, Senha-->
+            <h2>Pergunta 3: Dê um exemplo de senha forte:</h2>
+            <input type="password" id="p3" name="Pergunta3"
+            placeholder="Digite uma senha...">
+        </section>
+        <section> <!--Pergunta 4, Data-->
+            <h2>Pergunta 4, Em que ano o Flamengo levantou sua primeira Libertadores:</h2>
+            <input type="date" id="p4" name="Pergunta4">
+        </section>
+        <section><!--Pergunta 5, Seleção Múltipla-->
+            <h2>Pergunta 5: Quais desses times nunca foram rebaixados em sua liga:</h2>
+            <input type="checkbox" id="p5a" name="Pergunta5" value="Botafogo">
+            <label for="p5a">Botafogo</label>
+            <input type="checkbox" id="p5b" name="Pergunta5" value="Vasco">
+            <label for="p5b">Vasco</label>
+            <input type="checkbox" id="p5c" name="Pergunta5" value="Flamengo">
+            <label for="p5c">Flamengo</label>
+            <input type="checkbox" id="p5d" name="Pergunta5" value="Cruzeiro">
+            <label for="p5d">Cruzeiro</label>
+            <input type="checkbox" id="p5e" name="Pergunta5" value="São Paulo">
+            <label for="p5e">São Paulo</label>
+        </section>
+        <section><!--Pergunta 6, Upload de arquivo-->
+            <h2>Pergunta 6:Faça Upload de um estádio que sediou uma copa do mundo:</h2>
+            <input type="file" id="p6" name="Pergunta6">
+        </section>
+        <section><!--Pergunta 7, Menu suspenso-->
+            <h2>Pergunta 7: Selecione o nome da nova tecnologia usada no futebol com intuito de ajudar nas revisões de lances dificéis:</h2>
+            <form>
+                <select name="Pergunta7" id="p7">
+                    <option value="Chat Gpt">Chat Gpt</option>
+                    <option value="Var">Var</option>
+                    <option value="Netlix">Netlix</option>
+                    <option value="Hbo">Hbo</option>
+                </select>
+                <section><!--Pergunta 8, Imagem-->
+                    <h2>Pergunta 8: Envie a imagem do escudo do clube mais vitorioso da Champions League:</h2>
+                    <img src="img/real2.jpg" alt="logo da competição">
+                </section>
+                <section><!--Tabela De Pontuação-->
+                    <h2>Tabela de Pontuação</h2>
+                    <table border="1">
+                        <thead>
+                            <tr>
+                                <th>Pontuação</th>
+                                <th>Avaliação</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>0-2</td>
+                                <td>Não desista!</td>
+                            </tr>
+                            <tr>
+                                <td>3-4</td>
+                                <td>Melhorou,mas dá pra caprichar mais!</td>
+                            </tr>
+                             <tr>
+                                <td>5-7</td>
+                                <td>Bom,que Avanço!</td>
+                            </tr>
+                            <tr>
+                            <td>8</td>
+                                <td>Uau,amassou Lenda!</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2">Boa sorte na próxima!</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </section>
+            </form>
+        </section>
+        <section><!--Listas de Respostas-->
+            <h2>Verifique Suas Respostas:</h2>
+            <details>
+                <summary>Clique para ver as respostas.</summary>
+            <ol>
+                <li>Css</li>
+                <li>Html</li>
+                <li>Senha2026!</li>
+                <li>23/11/1981</li>
+                <li>Flamengo, São Paulo</li>
+                <li>Imagem que contenha algum país sede da copa do mundo.</li>
+                <li>Var</li>
+                <li>Real Madrid</li>
+            </ol>
+            </details>
+        </section>
+        <section><!--Formulário De Feedback-->
+            <h2>Avalie nosso quiz com seu feedback!</h2>
+            <form>
+                <fieldset>
+                    <legend>Informações de Contato</legend>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" nome="nome"> <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"> <br>
+                <label for="Comentários">Comentários:</label> <br>
+                <textarea id="Comentários" name="Comentários" rows="4" cols="30" placeholder="Digite seus Comentários"></textarea> <br>
+                <button onclick="alert('Feedback Enviado')">Envie o seu feedback.</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p class="paragrafo-footer">&copy; Quiz Teste. Todos Direitos Reservados.</p>
+        <p class="paragrafo-footer"> Para conhecer o criado do quiz <a href="https://www.instagram.com/stories/diogoskywalker/" target="_blank">Clique Aqui.</a></p>
+    </footer>
+</body>
+</html>
